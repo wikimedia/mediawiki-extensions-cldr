@@ -1,6 +1,8 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Vis M"
+		]
 	},
 	"cldr-language-name-aa": "അഫാർ",
 	"cldr-language-name-ab": "അബ്‌ഖാസിയൻ",
@@ -77,7 +79,7 @@
 	"cldr-language-name-cay": "കയൂഗ",
 	"cldr-language-name-cch": "അറ്റ്സാം",
 	"cldr-language-name-ccp": "ചക്‌മ",
-	"cldr-language-name-ce": "ചെചൻ",
+	"cldr-language-name-ce": "ചെചെൻ",
 	"cldr-language-name-ceb": "സെബുവാനോ",
 	"cldr-language-name-cgg": "ചിഗ",
 	"cldr-language-name-ch": "ചമോറോ",
@@ -342,8 +344,8 @@
 	"cldr-language-name-moe": "ഇന്നു-ഐമൂൻ",
 	"cldr-language-name-moh": "മോഹാക്",
 	"cldr-language-name-mos": "മൊസ്സി",
-	"cldr-language-name-mr": "മറാത്തി",
-	"cldr-language-name-ms": "മലെയ്",
+	"cldr-language-name-mr": "മറാഠി",
+	"cldr-language-name-ms": "മലയ്",
 	"cldr-language-name-mt": "മാൾട്ടീസ്",
 	"cldr-language-name-mua": "മുന്ദാംഗ്",
 	"cldr-language-name-mul": "പലഭാഷകൾ",
@@ -517,7 +519,7 @@
 	"cldr-language-name-tog": "ന്യാസാ ഡോങ്ക",
 	"cldr-language-name-tok": "ടോകി പോന",
 	"cldr-language-name-tpi": "ടോക് പിസിൻ",
-	"cldr-language-name-tr": "ടർക്കിഷ്",
+	"cldr-language-name-tr": "തുർക്കിഷ്",
 	"cldr-language-name-trv": "തരോക്കോ",
 	"cldr-language-name-ts": "സോംഗ",
 	"cldr-language-name-tsi": "സിംഷ്യൻ",
