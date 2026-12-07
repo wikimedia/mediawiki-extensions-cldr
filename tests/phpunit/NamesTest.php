@@ -299,7 +299,7 @@ class NamesTest extends MediaWikiIntegrationTestCase {
 					'ZM' => 'Zambia',
 					'ZW' => 'Zimbabwe',
 				],
-			'English langauge country name data as array' ],
+			'English language country name data as array' ],
 			[ 'api.php', [], 'Bad language code which silently fails to empty array' ]
 		];
 	}
