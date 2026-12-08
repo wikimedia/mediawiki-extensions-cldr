@@ -1,6 +1,8 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Srf123"
+		]
 	},
 	"cldr-language-name-aa": "ಅಫಾರ್",
 	"cldr-language-name-ab": "ಅಬ್ಖಾಜಿಯನ್",
@@ -416,7 +418,7 @@
 	"cldr-language-name-rm": "ರೊಮಾನ್ಶ್",
 	"cldr-language-name-rn": "ರುಂಡಿ",
 	"cldr-language-name-ro": "ರೊಮೇನಿಯನ್",
-	"cldr-language-name-ro-md": "ಮಾಲ್ಡೇವಿಯನ್",
+	"cldr-language-name-ro-md": "ಮೊಲ್ಡೋವನ್ ರೊಮೇನಿಯನ್",
 	"cldr-language-name-rof": "ರೊಂಬೊ",
 	"cldr-language-name-rom": "ರೋಮಾನಿ",
 	"cldr-language-name-ru": "ರಷ್ಯನ್",
