@@ -1,6 +1,8 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Hirho"
+		]
 	},
 	"cldr-language-name-aa": "アファル語",
 	"cldr-language-name-ab": "アブハズ語",
@@ -289,6 +291,7 @@
 	"cldr-language-name-iu": "イヌクティトット語",
 	"cldr-language-name-izh": "イングリア語",
 	"cldr-language-name-ja": "日本語",
+	"cldr-language-name-ja-hani": "漢字の日本語",
 	"cldr-language-name-ja-hira": "ひらがなの日本語",
 	"cldr-language-name-ja-hrkt": "ひらがなカタカナ混じりの日本語",
 	"cldr-language-name-ja-kana": "カタカナの日本語",
