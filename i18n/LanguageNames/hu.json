@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Koko1998",
 			"Tacsipacsi"
 		]
 	},
@@ -441,7 +442,7 @@
 	"cldr-language-name-rm": "rétoromán",
 	"cldr-language-name-rn": "kirundi",
 	"cldr-language-name-ro": "román",
-	"cldr-language-name-ro-md": "moldvai",
+	"cldr-language-name-ro-md": "moldovai román",
 	"cldr-language-name-rof": "rombo",
 	"cldr-language-name-rom": "roma",
 	"cldr-language-name-ru": "orosz",
