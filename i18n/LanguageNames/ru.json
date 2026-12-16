@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Mitte27",
 			"Stjn"
 		]
 	},
@@ -113,7 +114,7 @@
 	"cldr-language-name-cop": "коптский",
 	"cldr-language-name-cr": "кри",
 	"cldr-language-name-crg": "мичиф",
-	"cldr-language-name-crh": "крымско-татарский",
+	"cldr-language-name-crh": "крымскотатарский",
 	"cldr-language-name-crj": "юго-восточный кри",
 	"cldr-language-name-crk": "равнинный кри",
 	"cldr-language-name-crl": "северо-восточный кри",
