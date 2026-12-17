@@ -1,5 +1,7 @@
 <?php
 
+use MediaWiki\Utils\MWTimestamp;
+
 /**
  * Tests for TimeUnits
  * @author Santhosh Thottingal
