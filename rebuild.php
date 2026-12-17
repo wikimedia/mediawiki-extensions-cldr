@@ -14,6 +14,7 @@
 use MediaWiki\Extension\CLDR\CLDRParser;
 use MediaWiki\Extension\CLDR\PhpFileWriter;
 use MediaWiki\Json\FormatJson;
+use MediaWiki\Maintenance\Maintenance;
 use MediaWiki\MediaWikiServices;
 
 // Standard boilerplate to define $IP

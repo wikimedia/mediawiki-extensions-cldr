@@ -2,12 +2,12 @@
 
 namespace MediaWiki\Extension\CLDR;
 
-use Language;
 use MediaWiki\Hook\GetHumanTimestampHook;
+use MediaWiki\Language\Language;
 use MediaWiki\Languages\Hook\LanguageGetTranslatedLanguageNamesHook;
 use MediaWiki\MediaWikiServices;
-use MWTimestamp;
-use User;
+use MediaWiki\User\User;
+use MediaWiki\Utils\MWTimestamp;
 use Wikimedia\Leximorph\Provider as LeximorphProvider;
 
 /**
