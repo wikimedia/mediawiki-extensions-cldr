@@ -1,12 +1,27 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Ibrahim khashrowdi"
+		]
 	},
 	"cldr-language-name-aa": "افار",
+	"cldr-language-name-aae": "آربَریشی",
 	"cldr-language-name-ab": "آبخازی",
+	"cldr-language-name-abe": "روچ‌کپتین اَبِناکی",
+	"cldr-language-name-abq": "آبازایی",
+	"cldr-language-name-abq-latn": "آبازایی",
+	"cldr-language-name-abr": "ابرونی",
+	"cldr-language-name-abs": "آمبونی مَلایی",
+	"cldr-language-name-abu": "ابوری",
 	"cldr-language-name-ace": "آچه‌ای",
+	"cldr-language-name-acf": "سێنٹ لوسیایی کْریولی",
+	"cldr-language-name-ach": "آچولی",
+	"cldr-language-name-acm": "عراقی عربی",
 	"cldr-language-name-ada": "ادانگمی",
+	"cldr-language-name-adg": "آندِگِریبینهایی",
+	"cldr-language-name-adj": "آجوکرویی",
 	"cldr-language-name-ady": "ادیغی",
+	"cldr-language-name-ady-cyrl": "آدیغی (سیریلیک نِبیسّگ)",
 	"cldr-language-name-af": "افریکانس",
 	"cldr-language-name-agq": "اغیمی",
 	"cldr-language-name-ain": "آینو",
@@ -288,7 +303,7 @@
 	"cldr-language-name-rm": "رومانش",
 	"cldr-language-name-rn": "رونڈی",
 	"cldr-language-name-ro": "رومانی",
-	"cldr-language-name-ro-md": "مالداوی",
+	"cldr-language-name-ro-md": "مولداویایی رومانیایی",
 	"cldr-language-name-rof": "رومبویی",
 	"cldr-language-name-ru": "اوروسی",
 	"cldr-language-name-rup": "آرومانی",
