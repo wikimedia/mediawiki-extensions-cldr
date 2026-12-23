@@ -1,6 +1,8 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"GrandEscogriffe"
+		]
 	},
 	"cldr-language-name-aa": "afar",
 	"cldr-language-name-ab": "abkhaze",
@@ -46,10 +48,10 @@
 	"cldr-language-name-avk": "kotava",
 	"cldr-language-name-awa": "awadhi",
 	"cldr-language-name-ay": "aymara",
-	"cldr-language-name-az": "azerbaïdjanais",
+	"cldr-language-name-az": "azéri",
 	"cldr-language-name-az-cyrl": "azéri (écriture cyrillique)",
 	"cldr-language-name-ba": "bachkir",
-	"cldr-language-name-bal": "baloutchi",
+	"cldr-language-name-bal": "baloutche",
 	"cldr-language-name-ban": "balinais",
 	"cldr-language-name-bar": "bavarois",
 	"cldr-language-name-bas": "bassa",
@@ -134,6 +136,7 @@
 	"cldr-language-name-csw": "cri des marais",
 	"cldr-language-name-ctg": "chittagonien",
 	"cldr-language-name-cu": "slavon d’église",
+	"cldr-language-name-cus": "langues couchitiques",
 	"cldr-language-name-cv": "tchouvache",
 	"cldr-language-name-cy": "gallois",
 	"cldr-language-name-da": "danois",
@@ -321,6 +324,7 @@
 	"cldr-language-name-kmb": "kimboundou",
 	"cldr-language-name-kn": "kannada",
 	"cldr-language-name-ko": "coréen",
+	"cldr-language-name-ko-cn": "coréen de Chine",
 	"cldr-language-name-ko-kp": "coréen (Corée du Nord)",
 	"cldr-language-name-koi": "komi-permiak",
 	"cldr-language-name-kok": "konkani",
@@ -497,6 +501,7 @@
 	"cldr-language-name-pks": "langue des signes pakistanaise",
 	"cldr-language-name-pl": "polonais",
 	"cldr-language-name-pms": "piémontais",
+	"cldr-language-name-pnb": "pendjabi occidental",
 	"cldr-language-name-pnt": "pontique",
 	"cldr-language-name-pon": "pohnpei",
 	"cldr-language-name-pqm": "malécite-passamaquoddy",
@@ -572,6 +577,8 @@
 	"cldr-language-name-shi": "chleuh",
 	"cldr-language-name-shn": "shan",
 	"cldr-language-name-shu": "arabe tchadien",
+	"cldr-language-name-shy": "chaoui",
+	"cldr-language-name-shy-tfng": "chaoui (tifinagh)",
 	"cldr-language-name-si": "cingalais",
 	"cldr-language-name-sia": "same d’Akkala",
 	"cldr-language-name-sid": "sidamo",
@@ -649,6 +656,7 @@
 	"cldr-language-name-ts": "tsonga",
 	"cldr-language-name-tsd": "tsakonien",
 	"cldr-language-name-tsi": "tsimshian",
+	"cldr-language-name-tsu": "tsou",
 	"cldr-language-name-tt": "tatar",
 	"cldr-language-name-ttm": "tutchone du Nord",
 	"cldr-language-name-ttt": "tati caucasien",

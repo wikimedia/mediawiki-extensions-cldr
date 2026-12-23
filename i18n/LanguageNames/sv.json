@@ -1,6 +1,8 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Abbedabb"
+		]
 	},
 	"cldr-language-name-aa": "afar",
 	"cldr-language-name-ab": "abchaziska",
@@ -546,6 +548,9 @@
 	"cldr-language-name-sdc": "sassaresisk sardiska",
 	"cldr-language-name-sdh": "sydkurdiska",
 	"cldr-language-name-se": "nordsamiska",
+	"cldr-language-name-se-fi": "nordsamiska (Finland)",
+	"cldr-language-name-se-no": "nordsamiska (Norge)",
+	"cldr-language-name-se-se": "nordsamiska (Sverige)",
 	"cldr-language-name-see": "seneca",
 	"cldr-language-name-seh": "sena",
 	"cldr-language-name-sei": "seri",
@@ -561,7 +566,11 @@
 	"cldr-language-name-si": "singalesiska",
 	"cldr-language-name-sia": "akkalasamiska",
 	"cldr-language-name-sid": "sidamo",
+	"cldr-language-name-sjd": "kildinsamiska",
+	"cldr-language-name-sje": "pitesamiska",
 	"cldr-language-name-sjk": "kemisamiska",
+	"cldr-language-name-sjt": "tersamiska",
+	"cldr-language-name-sju": "umesamiska",
 	"cldr-language-name-sk": "slovakiska",
 	"cldr-language-name-sl": "slovenska",
 	"cldr-language-name-slh": "sydlushootseed",
