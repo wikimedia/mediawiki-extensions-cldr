@@ -1,6 +1,8 @@
 {
 	"@metadata": {
-		"authors": []
+		"authors": [
+			"Artsiom91"
+		]
 	},
 	"cldr-language-name-aa": "афарская",
 	"cldr-language-name-ab": "абхазская",
@@ -38,6 +40,7 @@
 	"cldr-language-name-ban": "балійская",
 	"cldr-language-name-bas": "басаа",
 	"cldr-language-name-be": "беларуская",
+	"cldr-language-name-be-tarask": "беларуская (тарашкевіца)",
 	"cldr-language-name-bem": "бемба",
 	"cldr-language-name-bez": "бена",
 	"cldr-language-name-bg": "балгарская",
