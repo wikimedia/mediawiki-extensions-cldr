@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Hzza3",
 			"Meno25"
 		]
 	},
@@ -1243,8 +1244,8 @@
 	"cldr-language-name-spv": "سامبالبوري",
 	"cldr-language-name-sq": "الألبانية",
 	"cldr-language-name-sr": "الصربية",
-	"cldr-language-name-sr-cyrl": "اللغة الصربية (بالأبجدية السيريلية)",
-	"cldr-language-name-sr-ec": "اللغة الصربية (بالأبجدية السيريلية)",
+	"cldr-language-name-sr-cyrl": "الصربية (بالأبجدية السيريلية)",
+	"cldr-language-name-sr-ec": "الصربية (بالأبجدية السيريلية)",
 	"cldr-language-name-sr-el": "الصربية (بالخط اللاتيني)",
 	"cldr-language-name-sr-latn": "الصربية (بالخط اللاتيني)",
 	"cldr-language-name-sr-me": "مونتينيغري",
